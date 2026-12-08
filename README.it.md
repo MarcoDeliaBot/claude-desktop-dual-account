@@ -1,6 +1,8 @@
 # Claude desktop: due account in contemporanea su Windows
 
-[English](README.md)
+[English](README.md) · **Italiano** · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt-BR.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+[![Buy me a coffee](https://img.shields.io/badge/%E2%98%95-Buy%20me%20a%20coffee-orange)](https://github.com/sponsors/MarcoDeliaBot)
 
 Usa una **seconda app Claude desktop con un altro account**, insieme a quella principale, su Windows. Senza macchina virtuale e senza un secondo utente Windows.
 
@@ -104,6 +106,10 @@ Aggiungi `-RemoveProfile` per cancellare anche i dati locali del secondo account
 - Un'installazione che non è un pacchetto MSIX non è supportata.
 - Istanza principale e secondaria sono indipendenti: impostazioni, estensioni, server MCP e sessioni di Claude Code non sono condivisi.
 - Se Anthropic introduce il cambio account ufficiale, usa quello.
+
+## Sostieni il progetto
+
+Se ti ha fatto risparmiare tempo, puoi [offrirmi un caffè ☕](https://github.com/sponsors/MarcoDeliaBot).
 
 ## Licenza
 
