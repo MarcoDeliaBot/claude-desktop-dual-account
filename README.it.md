@@ -14,7 +14,7 @@ Aprire una seconda istanza è la parte facile, e la trovi spiegata in molti post
 Claude.exe --user-data-dir="%LOCALAPPDATA%\Claude-Second"
 ```
 
-La seconda finestra si apre, **ma non riesci a fare il login**. Con l'accesso Google, il browser restituisce il risultato all'app con un link `claude://login/...`. Nella versione Microsoft Store (MSIX) di Claude desktop:
+La seconda finestra si apre, **ma non riesci a fare il login**. Con l'accesso Google, il browser restituisce il risultato all'app con un link `claude://login/...`. Quando Claude desktop è installato come pacchetto MSIX (dal Microsoft Store o dall'installer MSIX):
 
 1. Windows apre quel link attraverso la **registrazione del protocollo del pacchetto**. Questa strada ignora `HKCU\Software\Classes\claude`: modificare il registro non serve, e comunque Claude riscrive quella chiave a ogni avvio.
 2. Il link avvia quindi Claude **senza** il tuo `--user-data-dir`, arriva all'istanza **principale** e lei lo scarta.
@@ -31,13 +31,19 @@ Serve solo al primo accesso (o dopo un'uscita). Poi l'account resta collegato ne
 ## Requisiti
 
 - Windows 10/11
-- Claude desktop installato dal **Microsoft Store / installer MSIX** (l'app si trova in `C:\Program Files\WindowsApps\Claude_...`)
+- Claude desktop installato come **pacchetto MSIX**, dal Microsoft Store o dall'installer MSIX. L'app si trova in `C:\Program Files\WindowsApps\Claude_...`. Per controllare:
+
+  ```powershell
+  Get-AppxPackage -Name Claude | Select-Object Version, SignatureKind
+  ```
+
+  Se stampa una versione, va bene. `SignatureKind` vale `Store` per il Microsoft Store e `Developer` per l'installer MSIX: funzionano tutti e due. Se non stampa niente, questo strumento non fa per te.
 - Windows PowerShell 5.1 (già incluso)
 
 ## Installazione
 
-1. Scarica o clona questo repository.
-2. In PowerShell, dalla cartella del repository:
+1. Scarica o clona questo repository. Se scarichi lo ZIP, i file finiscono in una cartella chiamata `claude-desktop-dual-account-main`.
+2. In PowerShell, dalla cartella che contiene `scripts`:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\Install.ps1
@@ -56,12 +62,26 @@ Opzioni: `-Name "Claude Lavoro"` per cambiare il nome dei collegamenti, `-Profil
 
 1. Nel browser predefinito **esci da claude.ai** (dopo puoi rientrare).
 2. Apri **Claude 2 - Login**. Una finestra PowerShell ridotta a icona si mette in ascolto e si apre la seconda finestra di Claude.
-3. Nella **seconda finestra di Claude** clicca **Continua con Google** (o Apple).
+3. Nella **seconda finestra di Claude** clicca **Continua con Google** (o Apple). La riconosci perché è ferma sulla schermata di accesso; sulla barra delle applicazioni sta sotto la stessa icona della principale.
 4. Nel browser scegli l'account che vuoi per la seconda app.
 5. Quando il browser chiede **"Aprire Claude?"**, conferma.
 6. Entro pochi secondi la seconda finestra risulta collegata. L'ascolto si chiude da solo dopo 10 minuti.
 
 Da quel momento basta aprire **Claude 2**.
+
+## Se l'accesso non riesce
+
+Guarda i due log:
+
+- `%TEMP%\claude-secondary-login.log` deve contenere `Forwarded to the secondary instance: claude://login/google-auth`.
+- `%LOCALAPPDATA%\Claude-Second\logs\main.log` deve contenere `[oauth] obtained new token` subito dopo.
+
+Cause tipiche:
+
+- **Nessuna riga "Forwarded":** il browser è ancora collegato a claude.ai (esci e riprova), oppure i 10 minuti di ascolto sono finiti (riapri **Claude 2 - Login**).
+- **"Forwarded" c'è, ma il token no:** il link era vecchio. Il link di accesso vale circa 30 minuti ed è buono solo l'ultimo: clicca di nuovo **Continua con Google** nella seconda finestra e rifai l'accesso.
+
+Subito dopo l'accesso possono comparire in `main.log` righe `AbortError`: sono innocue.
 
 ## Consigli
 
@@ -80,8 +100,8 @@ Aggiungi `-RemoveProfile` per cancellare anche i dati locali del secondo account
 
 ## Limiti
 
-- Provato su due computer con Windows 11 (uno con una build Insider Preview), Claude desktop dal Microsoft Store (18.35363 sul primo) e accesso Google. Sul secondo, un'installazione da zero fatta seguendo solo questo README ha funzionato. L'accesso Apple dovrebbe seguire la stessa strada, ma non è stato provato.
-- L'eventuale installer non-Store non è stato provato.
+- Provato su due computer con Windows 11 (uno con una build Insider Preview) e accesso Google, entrambi con Claude desktop installato dall'installer MSIX (`SignatureKind` `Developer`, versione 18.35363 sul primo). Sul secondo, un'installazione da zero fatta seguendo solo questo README ha funzionato. Il pacchetto del Microsoft Store dovrebbe comportarsi allo stesso modo, ma non è stato provato. L'accesso Apple dovrebbe seguire la stessa strada, ma non è stato provato.
+- Un'installazione che non è un pacchetto MSIX non è supportata.
 - Istanza principale e secondaria sono indipendenti: impostazioni, estensioni, server MCP e sessioni di Claude Code non sono condivisi.
 - Se Anthropic introduce il cambio account ufficiale, usa quello.
 
