@@ -80,7 +80,7 @@ Add `-RemoveProfile` to also delete the second account's local data (close its w
 
 ## Limits
 
-- Tested on one machine, with Claude desktop 18.35363 (Microsoft Store build) on Windows 11, with Google sign-in. Apple sign-in should take the same path but has not been tested.
+- Tested on two machines with Windows 11 (one of them an Insider Preview build), Claude desktop from the Microsoft Store (18.35363 on the first one), Google sign-in. On the second machine, a fresh install that only followed this README worked. Apple sign-in should take the same path but has not been tested.
 - The non-Store installer (if you have one) has not been tested.
 - The main and the secondary instance are independent: settings, extensions, MCP servers and Claude Code sessions are not shared.
 - If Anthropic ships built-in account switching, use that instead.

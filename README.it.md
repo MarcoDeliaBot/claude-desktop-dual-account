@@ -80,7 +80,7 @@ Aggiungi `-RemoveProfile` per cancellare anche i dati locali del secondo account
 
 ## Limiti
 
-- Provato su un solo computer, con Claude desktop 18.35363 (versione Microsoft Store) su Windows 11 e accesso Google. L'accesso Apple dovrebbe seguire la stessa strada, ma non è stato provato.
+- Provato su due computer con Windows 11 (uno con una build Insider Preview), Claude desktop dal Microsoft Store (18.35363 sul primo) e accesso Google. Sul secondo, un'installazione da zero fatta seguendo solo questo README ha funzionato. L'accesso Apple dovrebbe seguire la stessa strada, ma non è stato provato.
 - L'eventuale installer non-Store non è stato provato.
 - Istanza principale e secondaria sono indipendenti: impostazioni, estensioni, server MCP e sessioni di Claude Code non sono condivisi.
 - Se Anthropic introduce il cambio account ufficiale, usa quello.
