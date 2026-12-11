@@ -19,13 +19,18 @@
     Only claude://login/ links are forwarded. The query string (one-time codes)
     is never written to the log or to the console.
 
+.PARAMETER DataDir
+    Full path of the data folder of the secondary instance.
+
 .PARAMETER ProfileName
-    Data folder name under %LOCALAPPDATA% of the secondary instance.
+    Version 1 option: data folder name under %LOCALAPPDATA%. Used only when
+    -DataDir is not given.
 
 .PARAMETER Minutes
     How long to listen before exiting on its own.
 #>
 param(
+    [string]$DataDir,
     [string]$ProfileName = 'Claude-Second',
     [int]$Minutes = 10
 )
@@ -37,7 +42,7 @@ if (-not $pkg) {
     throw 'Claude desktop (Microsoft Store / MSIX build) is not installed for this Windows user.'
 }
 $exe = Join-Path $pkg.InstallLocation 'app\Claude.exe'
-$dataDir = Join-Path $env:LOCALAPPDATA $ProfileName
+$dataDir = if ($DataDir) { $DataDir.TrimEnd('\') } else { Join-Path $env:LOCALAPPDATA $ProfileName }
 $logFile = Join-Path $env:TEMP 'claude-secondary-login.log'
 
 function Write-Log([string]$Message) {
@@ -48,7 +53,7 @@ function Write-Log([string]$Message) {
 
 $seen = @{}
 $deadline = (Get-Date).AddMinutes($Minutes)
-Write-Log "Listening for the Claude sign-in link for $Minutes minutes (profile: $ProfileName)."
+Write-Log "Listening for the Claude sign-in link for $Minutes minutes (data folder: $dataDir)."
 
 while ((Get-Date) -lt $deadline) {
     $procs = Get-CimInstance Win32_Process `
