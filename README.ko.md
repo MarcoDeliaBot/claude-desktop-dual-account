@@ -65,7 +65,7 @@ Windows는 작업 표시줄 단추를 앱 ID별로 묶는데, 두 인스턴스�
 
 ## 설치
 
-1. 이 저장소를 다운로드하거나 클론합니다. ZIP으로 다운로드하면 파일이 `claude-desktop-dual-account-main` 폴더에 들어갑니다.
+1. 이 저장소를 다운로드하거나 클론합니다. ZIP으로 다운로드하면 파일이 `dual-claude-main` 폴더에 들어갑니다.
 2. `scripts`가 들어 있는 폴더에서 PowerShell로 다음을 실행합니다:
 
 ```powershell

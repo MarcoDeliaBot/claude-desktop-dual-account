@@ -65,7 +65,7 @@ Windows 按应用 ID 对任务栏按钮分组，而两个实例的 ID 相同。�
 
 ## 安装
 
-1. 下载或克隆本仓库。如果下载的是 ZIP，文件会位于名为 `claude-desktop-dual-account-main` 的文件夹中。
+1. 下载或克隆本仓库。如果下载的是 ZIP，文件会位于名为 `dual-claude-main` 的文件夹中。
 2. 在 PowerShell 中，从包含 `scripts` 的文件夹运行：
 
 ```powershell

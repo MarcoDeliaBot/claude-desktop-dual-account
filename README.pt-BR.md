@@ -65,7 +65,7 @@ O Windows agrupa os botões da barra de tarefas pelo ID do app, e as duas instâ
 
 ## Instalação
 
-1. Baixe ou clone este repositório. Se baixar o ZIP, os arquivos ficam em uma pasta chamada `claude-desktop-dual-account-main`.
+1. Baixe ou clone este repositório. Se baixar o ZIP, os arquivos ficam em uma pasta chamada `dual-claude-main`.
 2. Execute no PowerShell, a partir da pasta que contém `scripts`:
 
 ```powershell

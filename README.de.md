@@ -65,7 +65,7 @@ Windows gruppiert Taskleisten-Schaltflächen nach App-ID, und beide Instanzen ha
 
 ## Installation
 
-1. Lade dieses Repository herunter oder klone es. Wenn du das ZIP herunterlädst, landen die Dateien in einem Ordner namens `claude-desktop-dual-account-main`.
+1. Lade dieses Repository herunter oder klone es. Wenn du das ZIP herunterlädst, landen die Dateien in einem Ordner namens `dual-claude-main`.
 2. Führe in PowerShell aus dem Ordner, der `scripts` enthält, Folgendes aus:
 
 ```powershell

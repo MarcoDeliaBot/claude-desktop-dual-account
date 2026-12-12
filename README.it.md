@@ -63,7 +63,7 @@ Windows raggruppa i pulsanti della barra per identità dell'app, e le due istanz
 
 ## Installazione
 
-1. Scarica o clona questo repository. Se scarichi lo ZIP, i file finiscono in una cartella chiamata `claude-desktop-dual-account-main`.
+1. Scarica o clona questo repository. Se scarichi lo ZIP, i file finiscono in una cartella chiamata `dual-claude-main`.
 2. In PowerShell, dalla cartella che contiene `scripts`:
 
 ```powershell

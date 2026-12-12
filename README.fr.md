@@ -65,7 +65,7 @@ Windows regroupe les boutons de la barre des tâches par identifiant d'applicati
 
 ## Installation
 
-1. Téléchargez ou clonez ce dépôt. Si vous téléchargez le ZIP, les fichiers se retrouvent dans un dossier nommé `claude-desktop-dual-account-main`.
+1. Téléchargez ou clonez ce dépôt. Si vous téléchargez le ZIP, les fichiers se retrouvent dans un dossier nommé `dual-claude-main`.
 2. Exécutez dans PowerShell, depuis le dossier qui contient `scripts` :
 
 ```powershell
