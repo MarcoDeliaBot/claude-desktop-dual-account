@@ -63,7 +63,7 @@ Windows groups taskbar buttons by app ID, and both instances have the same one. 
 
 ## Install
 
-1. Download or clone this repository. If you download the ZIP, the files end up in a folder named `claude-desktop-dual-account-main`.
+1. Download or clone this repository. If you download the ZIP, the files end up in a folder named `dual-claude-main`.
 2. Run in PowerShell, from the folder that contains `scripts`:
 
 ```powershell
