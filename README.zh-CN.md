@@ -1,4 +1,4 @@
-# Claude 桌面版：在 Windows 上同时使用两个或更多账号
+# Dual Claude · Claude 桌面版：在 Windows 上同时使用两个或更多账号
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt-BR.md) · **中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 

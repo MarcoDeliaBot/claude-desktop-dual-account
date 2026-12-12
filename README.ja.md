@@ -1,4 +1,4 @@
-# Claude デスクトップ版：Windows で 2 つ以上のアカウントを同時に使う
+# Dual Claude · Claude デスクトップ版：Windows で 2 つ以上のアカウントを同時に使う
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt-BR.md) · [中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md)
 

@@ -1,4 +1,4 @@
-# Claude desktop: two or more accounts side by side on Windows
+# Dual Claude · Claude desktop: two or more accounts side by side on Windows
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt-BR.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -164,6 +164,12 @@ Add `-RemoveProfile` to also delete that account's local data (close its window 
 ## Support
 
 If this saved you time, you can [buy me a coffee ☕](https://github.com/sponsors/MarcoDeliaBot).
+
+## More free AI tools by the same author
+
+- [FreeDuet](https://github.com/MarcoDeliaBot/freeduet): a free, open-source alternative to Claude Duet and OpenAI dots, a self-hosted team of AI assistants.
+- [handy-llm](https://github.com/MarcoDeliaBot/handy-llm): a big model thinks, a local LLM does the work for free, the big model checks.
+- [FreeLLMArena](https://github.com/MarcoDeliaBot/freellmrank): the best free AI models, ranked by real Arena votes.
 
 ## License
 

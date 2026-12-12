@@ -1,4 +1,4 @@
-# Claude 데스크톱: Windows에서 두 개 이상의 계정을 동시에 사용하기
+# Dual Claude · Claude 데스크톱: Windows에서 두 개 이상의 계정을 동시에 사용하기
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt-BR.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어**
 

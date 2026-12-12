@@ -1,4 +1,4 @@
-# Claude Desktop: zwei oder mehr Konten gleichzeitig unter Windows
+# Dual Claude · Claude Desktop: zwei oder mehr Konten gleichzeitig unter Windows
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Deutsch** · [Français](README.fr.md) · [Português](README.pt-BR.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 

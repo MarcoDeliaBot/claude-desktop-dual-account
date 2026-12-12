@@ -1,4 +1,4 @@
-# Claude desktop : deux comptes ou plus en parallèle sous Windows
+# Dual Claude · Claude desktop : deux comptes ou plus en parallèle sous Windows
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Deutsch](README.de.md) · **Français** · [Português](README.pt-BR.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
